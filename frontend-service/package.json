@@ -24,7 +24,7 @@
   "devDependencies": {
     "@quasar/vite-plugin": "^1.7.0",
     "@rushstack/eslint-patch": "^1.10.2",
-    "@tsconfig/node18": "^18.2.4",
+    "@tsconfig/node20": "^20.1.0",
     "@types/node": "^22.0.0",
     "@vitejs/plugin-vue": "^5.0.4",
     "@vitejs/plugin-vue-jsx": "^4.0.0",
